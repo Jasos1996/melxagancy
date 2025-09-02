@@ -1,21 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { 
-  Menu, 
-  X, 
-  ChevronDown, 
-  Star, 
-  Users, 
-  BarChart3, 
-  Settings, 
-  LogOut,
-  Eye,
-  EyeOff,
-  Plus,
-  Edit,
-  Trash2,
-  Save,
-  Cancel
-} from 'lucide-react';
+import { Menu, X, ChevronDown, Star, Users, BarChart3, Settings, LogOut, Eye, EyeOff, Plus, Edit, Trash2, Save, Ambulance as Cancel } from 'lucide-react';
 import { supabase } from './lib/supabase';
 
 interface User {
